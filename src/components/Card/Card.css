@@ -1,7 +1,9 @@
 .card {
     position: relative;
-    width: 150px;
-    height: 200px;
+    width: 100%;
+    max-width: 150px;
+    aspect-ratio: 3 / 4;
+    margin: 0 auto;
     perspective: 1000px;
 }
 

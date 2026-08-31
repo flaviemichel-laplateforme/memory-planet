@@ -31,8 +31,8 @@ function App() {
     //Mélanger les cartes
     const shuffleCards = () => {
         const shuffleCards = [...cardImages, ...cardImages]
-            .sort(() => Math.random() - 0, 5)
-            .map((card) => ({ ...card, id: Math.random }));
+            .sort(() => Math.random() - 0.5)
+            .map((card) => ({ ...card, id: Math.random() }));
 
         setChoiceOne(null);
         setChoiceTwo(null);

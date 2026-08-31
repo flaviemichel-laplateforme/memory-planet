@@ -1,17 +1,33 @@
 .App {
   max-width: 800px;
+  width: 100%;
   text-align: center;
   font-family: Arial, sans-serif;
   margin: 30px auto;
+  padding: 0 15px;
 }
 
 .card-grid {
   margin: 30px auto;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 150px));
   gap: 30px;
   justify-content: center;
-  width: fit-content;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+  }
+}
+
+@media (max-width: 400px) {
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
 }
 
 .victory-message {
